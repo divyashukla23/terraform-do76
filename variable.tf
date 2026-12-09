@@ -1,0 +1,17 @@
+variable "aws_region" {
+  description = "AWS region"
+  type        = string
+  default     = "us-east-2"
+}
+
+variable "instance_type" {
+  description = "EC2 instance type"
+  type        = string
+  default     = "t2.micro"
+}
+
+variable "server_name" {
+  description = "Name of EC2 server"
+  type        = string
+  default     = "Terraform-Demo-Server"
+}
